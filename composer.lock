@@ -2531,16 +2531,16 @@
         },
         {
             "name": "phpdocumentor/type-resolver",
-            "version": "2.1.0",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpDocumentor/TypeResolver.git",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/dbe2133bb23e2e33a6834f4ed417f24a1b167769",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769",
+                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
                 "shasum": ""
             },
             "require": {
@@ -2583,10 +2583,10 @@
             "description": "A PSR-5 based resolver of Class names, Types and Structural Element Names",
             "support": {
                 "issues": "https://github.com/phpDocumentor/TypeResolver/issues",
-                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.0"
+                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.1"
             },
-            "time": "2026-09-27T19:32:54+00:00",
-            "published-time": "2026-09-28T18:39:55+00:00"
+            "time": "2026-12-26T11:57:00+00:00",
+            "published-time": "2026-12-26T11:58:31+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
@@ -4613,16 +4613,16 @@
         },
         {
             "name": "vimeo/psalm",
-            "version": "6.22.0",
+            "version": "6.23.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "9466be608a27921d637c5c743d73574926c65bee"
+                "reference": "3cf06aee608c504994dddf68928a756876987da5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/9466be608a27921d637c5c743d73574926c65bee",
-                "reference": "9466be608a27921d637c5c743d73574926c65bee",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/3cf06aee608c504994dddf68928a756876987da5",
+                "reference": "3cf06aee608c504994dddf68928a756876987da5",
                 "shasum": ""
             },
             "require": {
@@ -4667,7 +4667,7 @@
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/phpdoc-parser": "^1.6",
                 "phpunit/phpunit": "^9.6",
-                "psalm/plugin-mockery": "^1.1",
+                "psalm/plugin-mockery": "^1.1 <1.4",
                 "psalm/plugin-phpunit": "^0.19",
                 "slevomat/coding-standard": "^8.4",
                 "squizlabs/php_codesniffer": "^3.6",
@@ -4727,8 +4727,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-23T17:32:28+00:00",
-            "published-time": "2026-12-23T18:30:10+00:00"
+            "time": "2026-12-26T23:04:48+00:00",
+            "published-time": "2026-12-27T00:44:04+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -5136,7 +5136,7 @@
         },
         {
             "name": "php-standard-library/collection",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/collection.git",
@@ -5196,14 +5196,14 @@
                 "vector"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/collection/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/collection/tree/6.4.4"
             },
             "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:50+00:00"
+            "published-time": "2026-12-26T12:51:52+00:00"
         },
         {
             "name": "php-standard-library/comparison",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/comparison.git",
@@ -5262,14 +5262,14 @@
                 "ordering"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/comparison/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/comparison/tree/6.4.4"
             },
             "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:49+00:00"
+            "published-time": "2026-12-26T12:51:52+00:00"
         },
         {
             "name": "php-standard-library/default",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/default.git",
@@ -5322,14 +5322,14 @@
                 "interface"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/default/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/default/tree/6.4.4"
             },
             "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:53+00:00"
+            "published-time": "2026-12-26T12:51:51+00:00"
         },
         {
             "name": "php-standard-library/either-or-both",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/either-or-both.git",
@@ -5392,14 +5392,14 @@
                 "union-type"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/either-or-both/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/either-or-both/tree/6.4.4"
             },
             "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:51+00:00"
+            "published-time": "2026-12-26T12:51:48+00:00"
         },
         {
             "name": "php-standard-library/filesystem",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/filesystem.git",
@@ -5462,23 +5462,23 @@
                 "filesystem"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/filesystem/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/filesystem/tree/6.4.4"
             },
             "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:50+00:00"
+            "published-time": "2026-12-26T12:51:51+00:00"
         },
         {
             "name": "php-standard-library/foundation",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/foundation.git",
-                "reference": "400425a75c416acc1f620d38a696305e3bd98099"
+                "reference": "c856e8d00e57f2785aa075fa4ef5bbc76f1893a6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/foundation/zipball/400425a75c416acc1f620d38a696305e3bd98099",
-                "reference": "400425a75c416acc1f620d38a696305e3bd98099",
+                "url": "https://api.github.com/repos/php-standard-library/foundation/zipball/c856e8d00e57f2785aa075fa4ef5bbc76f1893a6",
+                "reference": "c856e8d00e57f2785aa075fa4ef5bbc76f1893a6",
                 "shasum": ""
             },
             "require": {
@@ -5526,14 +5526,14 @@
                 "invariant"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/foundation/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/foundation/tree/6.4.4"
             },
-            "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:49+00:00"
+            "time": "2026-12-26T06:08:03+00:00",
+            "published-time": "2026-12-26T12:51:52+00:00"
         },
         {
             "name": "php-standard-library/iter",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/iter.git",
@@ -5599,14 +5599,14 @@
                 "iterator"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/iter/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/iter/tree/6.4.4"
             },
             "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:48+00:00"
+            "published-time": "2026-12-26T12:51:50+00:00"
         },
         {
             "name": "php-standard-library/option",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/option.git",
@@ -5666,23 +5666,23 @@
                 "some"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/option/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/option/tree/6.4.4"
             },
             "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:51+00:00"
+            "published-time": "2026-12-26T12:51:50+00:00"
         },
         {
             "name": "php-standard-library/type",
-            "version": "6.4.2",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-standard-library/type.git",
-                "reference": "fde796f5c981865a6235c42dd15e9402b79f172d"
+                "reference": "9b26485cb372e344b5b9387faf78e84ce5f62e56"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-standard-library/type/zipball/fde796f5c981865a6235c42dd15e9402b79f172d",
-                "reference": "fde796f5c981865a6235c42dd15e9402b79f172d",
+                "url": "https://api.github.com/repos/php-standard-library/type/zipball/9b26485cb372e344b5b9387faf78e84ce5f62e56",
+                "reference": "9b26485cb372e344b5b9387faf78e84ce5f62e56",
                 "shasum": ""
             },
             "require": {
@@ -5741,10 +5741,10 @@
                 "validation"
             ],
             "support": {
-                "source": "https://github.com/php-standard-library/type/tree/6.4.2"
+                "source": "https://github.com/php-standard-library/type/tree/6.4.4"
             },
-            "time": "2026-10-27T23:29:50+00:00",
-            "published-time": "2026-10-28T15:57:52+00:00"
+            "time": "2026-12-26T12:18:33+00:00",
+            "published-time": "2026-12-26T12:52:56+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
