@@ -5748,16 +5748,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.7.2",
+            "version": "14.7.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "022e3b1a89074124fb67c4f5fb64bfe93ba6b3b1"
+                "reference": "f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/022e3b1a89074124fb67c4f5fb64bfe93ba6b3b1",
-                "reference": "022e3b1a89074124fb67c4f5fb64bfe93ba6b3b1",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c",
+                "reference": "f67d86d0fb16dc2cb23b32fd2aa80f2f279a4b2c",
                 "shasum": ""
             },
             "require": {
@@ -5775,7 +5775,7 @@
                 "sebastian/version": "^7.1.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.5.5"
+                "phpunit/phpunit": "^13.5.6"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -5813,7 +5813,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.7.2"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.7.3"
             },
             "funding": [
                 {
@@ -5829,8 +5829,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-25T11:13:58+00:00",
-            "published-time": "2026-12-25T11:15:41+00:00"
+            "time": "2026-12-29T05:16:29+00:00",
+            "published-time": "2026-12-29T05:20:35+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
@@ -7245,32 +7245,32 @@
         },
         {
             "name": "slevomat/coding-standard",
-            "version": "8.32.0",
+            "version": "8.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/slevomat/coding-standard.git",
-                "reference": "a3626af1ca230c42b8e0486c1448c19a8fb9d09f"
+                "reference": "f09f20af2f4f8a87b2b5cfa879f2e872b1ca4d88"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/slevomat/coding-standard/zipball/a3626af1ca230c42b8e0486c1448c19a8fb9d09f",
-                "reference": "a3626af1ca230c42b8e0486c1448c19a8fb9d09f",
+                "url": "https://api.github.com/repos/slevomat/coding-standard/zipball/f09f20af2f4f8a87b2b5cfa879f2e872b1ca4d88",
+                "reference": "f09f20af2f4f8a87b2b5cfa879f2e872b1ca4d88",
                 "shasum": ""
             },
             "require": {
                 "dealerdirect/phpcodesniffer-composer-installer": "^0.7 || ^1.2.1",
                 "php": "^7.4 || ^8.0",
-                "phpstan/phpdoc-parser": "^2.4.1",
+                "phpstan/phpdoc-parser": "^2.6.1",
                 "squizlabs/php_codesniffer": "^4.0.4"
             },
             "require-dev": {
                 "phing/phing": "3.0.1|3.1.2",
                 "php-parallel-lint/php-parallel-lint": "1.4.0",
-                "phpstan/phpstan": "2.3.7",
-                "phpstan/phpstan-deprecation-rules": "2.0.6",
-                "phpstan/phpstan-phpunit": "2.1.3",
-                "phpstan/phpstan-strict-rules": "2.1.2",
-                "phpunit/phpunit": "9.6.38|10.5.66|11.4.4|11.5.58|12.5.45"
+                "phpstan/phpstan": "2.4.1",
+                "phpstan/phpstan-deprecation-rules": "2.0.7",
+                "phpstan/phpstan-phpunit": "2.1.11",
+                "phpstan/phpstan-strict-rules": "2.1.3",
+                "phpunit/phpunit": "9.6.39|10.5.67|11.4.4|11.5.58|12.5.51"
             },
             "type": "phpcodesniffer-standard",
             "extra": {
@@ -7294,7 +7294,7 @@
             ],
             "support": {
                 "issues": "https://github.com/slevomat/coding-standard/issues",
-                "source": "https://github.com/slevomat/coding-standard/tree/8.32.0"
+                "source": "https://github.com/slevomat/coding-standard/tree/8.32.1"
             },
             "funding": [
                 {
@@ -7306,8 +7306,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-26T06:14:25+00:00",
-            "published-time": "2026-11-26T06:36:39+00:00"
+            "time": "2026-12-29T10:18:48+00:00",
+            "published-time": "2026-12-29T10:24:58+00:00"
         },
         {
             "name": "squizlabs/php_codesniffer",
